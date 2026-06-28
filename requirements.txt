@@ -1,0 +1,11 @@
+pip==24.0
+setuptools
+wheel
+
+git+https://github.com/pytorch/fairseq.git@main
+
+ai4bharat-transliteration
+torch
+pandas
+
+https://github.com/kpu/kenlm/archive/master.zip
